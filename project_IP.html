@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Создаём сайт самі | Этапы и инструменты ручной вёрстки (HTML/CSS)</title>
+    <meta name="description" content="Полное руководство по созданию сайта: от идеи до публикации. Особый упор на ручную вёрстку — инструменты для HTML, CSS, редакторы кода, советы новичкам.">
+</head>
+<body>
+
+<section class="hero">
+    <div class="container">
+        <h1>Создание собственного сайта:<br>Этапы и инструменты</h1>
+    </div>
+</section>
+
+<div class="container">
+
+    <!-- ЭТАПЫ -->
+    <div class="section">
+        <h2 class="section-title">📌 6 этапов создания сайта</h2>
+        <div class="stages-grid">
+            <div class="stage-card">
+                <div class="stage-number">Шаг 1</div>
+                <h3>💡 Идея</h3>
+                <p>Определение типа сайта (блог, портфолио, лендинг, интернет-магазин). Записать цели, подумать о целевой аудитории. Нарисовать от руки примерную карту страниц: главная, раздел услуг, контакты.</p>
+                <div class="tools-tag"><span class="tool-label">📝 Блокнот / Miro</span><span class="tool-label">🎯 Google Docs (ТЗ)</span></div>
+            </div>
+            <div class="stage-card">
+                <div class="stage-number">Шаг 2</div>
+                <h3>🎨 Создание макета сайта</h3>
+                <p>Создать «скелет» будущих страниц (wireframe) — расположение меню, заголовков, текста, изображений. Для дизайна использовать простые инструменты вроде Figma, Penpot или даже бумагу. Выберать 2-3 основных цвета и читаемые шрифты.</p>
+                <div class="tools-tag"><span class="tool-label">Figma (бесплатно)</span><span class="tool-label">Canva</span><span class="tool-label">Penpot</span></div>
+            </div>
+            <div class="stage-card">
+                <div class="stage-number">Шаг 3</div>
+                <h3>🛠️ Ручная вёрстка (HTML/CSS) — ключевой этап</h3>
+                <p>Превращение дизайн в реальную веб-страницу с помощью HTML (структура) и CSS (внешний вид). Это основа веба. Именно на этом этапе можно получить полный контроль над кодом.</p>
+                <div class="tools-tag"><span class="tool-label">HTML5</span><span class="tool-label">CSS3</span><span class="tool-label">VS Code / Sublime</span></div>
+            </div>
+            <div class="stage-card">
+                <div class="stage-number">Шаг 4</div>
+                <h3>📄 Наполнение контентом</h3>
+                <p>Добавьте тексты, качественные изображения, видео, карты. Контент — то, ради чего люди приходят. Пишите грамотно и с пользой. Сжимайте картинки (TinyPNG), чтобы сайт загружался быстро.</p>
+                <div class="tools-tag"><span class="tool-label">Unsplash (фото)</span><span class="tool-label">Squoosh</span></div>
+            </div>
+            <div class="stage-card">
+                <div class="stage-number">Шаг 5</div>
+                <h3>🌐 Домен и хостинг</h3>
+                <p>Чтобы сайт был доступен в сети, нужен домен (адрес, например, moy-sait.ru) и хостинг — место на сервере. Для статических HTML-сайтов идеально подходят <strong>GitHub Pages</strong> или <strong>Netlify</strong> (бесплатно). Домен можно купить у регистратора (reg.ru, nic.ru).</p>
+                <div class="tools-tag"><span class="tool-label">GitHub Pages</span><span class="tool-label">Netlify</span><span class="tool-label">Reg.ru / Beget</span></div>
+            </div>
+            <div class="stage-card">
+                <div class="stage-number">Шаг 6</div>
+                <h3>🚀 Запуск и SEO</h3>
+                <p>После публикации необходимо добавить сайт в поисковые системы (Google Search Console, Яндекс.Вебмастер), настроить простую аналитику. Рассказать о сайте в соцсетях, улучша его постепенно.</p>
+                <div class="tools-tag"><span class="tool-label">Google Analytics</span><span class="tool-label">Search Console</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ИНСТРУМЕНТЫ ДЛЯ РУЧНОЙ ВЁРСТКИ + ОСНОВЫ HTML/CSS (очень подробно) -->
+    <div class="section">
+        <h2 class="section-title">🧰 Инструменты для ручной вёрстки и изучения HTML/CSS</h2>
+        <div class="section-sub">Если вы решили создавать сайт с нуля, используя чистый код — вот полный набор инструментов и технологий. Здесь же базовые примеры, чтобы сразу начать.</div>
+
+        <div class="instruments-grid">
+            <!-- Редакторы кода -->
+            <div class="instrument-card">
+                <div class="instrument-icon">⌨️</div>
+                <div class="instrument-cat">Редакторы кода</div>
+                <h4>Visual Studio Code</h4>
+                <p>Самый популярный бесплатный редактор. Подсветка синтаксиса, автодополнение, эмуляция сервера (Live Server), сотни расширений. Идеален для HTML/CSS.</p>
+                <div class="tools-tag"><span class="tool-label">VS Code Insiders</span><span class="tool-label">Sublime Text</span><span class="tool-label">Atom (legacy)</span></div>
+            </div>
+
+            <!-- Основы HTML -->
+            <div class="instrument-card">
+                <div class="instrument-icon">📄</div>
+                <div class="instrument-cat">Основы HTML</div>
+                <h4>HTML5 — структура</h4>
+                <p>HTML (HyperText Markup Language) задаёт каркас сайта: заголовки, абзацы, изображения, ссылки. Без HTML страница не существует.</p>
+                <div class="code-sample">
+                    &lt;!DOCTYPE html&gt;<br>
+                    &lt;html&gt;<br>
+                    &nbsp;&nbsp;&lt;head&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;title&gt;Мой сайт&lt;/title&gt;<br>
+                    &nbsp;&nbsp;&lt;/head&gt;<br>
+                    &nbsp;&nbsp;&lt;body&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;h1&gt;Привет, мир!&lt;/h1&gt;<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&lt;p&gt;Это абзац текста.&lt;/p&gt;<br>
+                    &nbsp;&nbsp;&lt;/body&gt;<br>
+                    &lt;/html&gt;
+                </div>
+            </div>
+
+            <!-- Основы CSS -->
+            <div class="instrument-card">
+                <div class="instrument-icon">🎨</div>
+                <div class="instrument-cat">Основы CSS</div>
+                <h4>CSS — стилизация</h4>
+                <p>CSS (Cascading Style Sheets) отвечает за цвета, шрифты, отступы, расположение блоков. Делает сайт красивым и удобным.</p>
+                <div class="code-sample">
+                    body {<br>
+                    &nbsp;&nbsp;font-family: sans-serif;<br>
+                    &nbsp;&nbsp;background: #f0f4f8;<br>
+                    &nbsp;&nbsp;color: #1f2f3a;<br>
+                    }<br>
+                    h1 {<br>
+                    &nbsp;&nbsp;color: #1f6e8a;<br>
+                    &nbsp;&nbsp;border-left: 4px solid gold;<br>
+                    &nbsp;&nbsp;padding-left: 15px;<br>
+                    }
+                </div>
+            </div>
+
+            <!-- Инструменты разработчика -->
+            <div class="instrument-card">
+                <div class="instrument-icon">🔧</div>
+                <div class="instrument-cat">Отладка и инспекция</div>
+                <h4>DevTools в браузере</h4>
+                <p>Встроенные инструменты Chrome/Firefox (клавиша F12). Позволяют смотреть код, править стили на лету, проверять адаптивность. Лучший друг верстальщика.</p>
+                <div class="tools-tag"><span class="tool-label">Chrome DevTools</span><span class="tool-label">Firefox Inspector</span></div>
+            </div>
+
+            <!-- CSS-фреймворки и препроцессоры -->
+            <div class="instrument-card">
+                <div class="instrument-icon">⚡</div>
+                <div class="instrument-cat">Ускорители вёрстки</div>
+                <h4>Фреймворки (Bootstrap / Tailwind)</h4>
+                <p>Готовые наборы стилей и компонентов. Bootstrap даёт сетку и кнопки, Tailwind — утилитарные классы. Ускоряют разработку, но полезно знать и чистый CSS.</p>
+                <div class="tools-tag"><span class="tool-label">Bootstrap 5</span><span class="tool-label">Tailwind CSS</span><span class="tool-label">SCSS (препроцессор)</span></div>
+            </div>
+
+            <!-- Онлайн-песочницы -->
+            <div class="instrument-card">
+                <div class="instrument-icon">☁️</div>
+                <div class="instrument-cat">Песочницы для кода</div>
+                <h4>CodePen / JSFiddle</h4>
+                <p>Онлайн-редакторы, где можно писать HTML, CSS, JS и сразу видеть результат. Отлично подходят для экспериментов и примеров без установки программ.</p>
+                <div class="tools-tag"><span class="tool-label">CodePen</span><span class="tool-label">JSFiddle</span><span class="tool-label">Replit</span></div>
+            </div>
+        </div>
+
+        <!-- Дополнительный блок: что нужно знать про HTML/CSS -->
+        <div class="highlight">
+            <strong>📖 Базовый минимум для создания первого сайта на HTML/CSS:</strong><br><br>
+            • <strong>HTML-теги:</strong> &lt;html&gt;, &lt;head&gt;, &lt;body&gt;, &lt;header&gt;, &lt;main&gt;, &lt;footer&gt;, &lt;div&gt;, &lt;h1&gt;-&lt;h6&gt;, &lt;p&gt;, &lt;a&gt; (ссылки), &lt;img&gt; (картинки).<br>
+            • <strong>CSS-свойства:</strong> color, background, font-size, margin, padding, display (flex/grid для расположения), border, width, height.<br>
+            • <strong>Как связать CSS с HTML:</strong> через тег &lt;link rel="stylesheet" href="style.css"&gt; внутри &lt;head&gt;.<br>
+            • <strong>Адаптивность:</strong> используйте медиазапросы (@media) и относительные единицы (%, vw).<br>
+            • <strong>Где учиться бесплатно:</strong> HTML Academy (тренажёры), MDN Web Docs, YouTube-каналы (Фрилансер по жизни, WebDesign Master).<br><br>
+            🎯 <strong>Практический совет:</strong> создайте на компьютере папку, внутри — index.html и style.css. Напишите простую страницу о себе, откройте в браузере. Делайте небольшие изменения, смотрите, как реагирует страница — это лучший способ освоиться.
+        </div>
+
+        <!-- Сравнение способов: конструктор против ручной вёрстки -->
+        <h3 style="font-size: 1.5rem; margin: 40px 0 16px 0;">🤔 Конструктор или ручная вёрстка? Сравнение</h3>
+        <table class="comp-table">
+            <thead>
+                <tr><th>Критерий</th><th>Конструкторы (Tilda, Wix)</th><th>Ручная вёрстка (HTML/CSS)</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Скорость старта</td><td>Очень быстро (часы)</td><td>Требует времени на изучение (недели)</td></tr>
+                <tr><td>Гибкость дизайна</td><td>Ограничена шаблонами</td><td>Полная свобода, любой дизайн</td></tr>
+                <tr><td>Стоимость</td><td>Бесплатные тарифы с ограничениями / платные</td><td>Бесплатно (только домен/хостинг по желанию)</td></tr>
+                <tr><td>Контроль над кодом</td><td>Минимальный</td><td>Абсолютный, вы пишете каждую строчку</td></tr>
+                <tr><td>Для кого подходит</td><td>Новички без технических знаний</td><td>Тем, кто хочет стать веб-разработчиком или получить уникальный сайт</td></tr>
+            </tbody>
+        </table>
+        <p>Если ваша цель — научиться создавать сайты профессионально, понимать, как работает веб — выбирайте <strong>HTML, CSS, а затем JavaScript</strong>. Это инвестиция в навыки на годы вперёд.</p>
+    </div>
+
+    <!-- Дополнительные инструменты и ресурсы -->
+    <div class="section">
+        <h2 class="section-title">📚 Полезные ресурсы для изучения веб-вёрстки</h2>
+        <div class="section-sub">Где брать знания, практиковаться и задавать вопросы.</div>
+        <div class="instruments-grid" style="margin-top: 0;">
+            <div class="instrument-card">
+                <div class="instrument-icon">📘</div>
+                <h4>MDN Web Docs (Mozilla)</h4>
+                <p>Самый полный и актуальный справочник по HTML, CSS, JavaScript. Переведён на русский. Идеален, если забыли синтаксис или хотите углубиться.</p>
+                <div class="tools-tag"><span class="tool-label">developer.mozilla.org</span></div>
+            </div>
+            <div class="instrument-card">
+                <div class="instrument-icon">🎓</div>
+                <h4>HTML Academy</h4>
+                <p>Интерактивные курсы и тренажёры прямо в браузере. Начинайте с бесплатных интенсиваов "HTML и CSS". Практика с первого занятия.</p>
+            </div>
+            <div class="instrument-card">
+                <div class="instrument-icon">🧩</div>
+                <h4>Frontend Mentor</h4>
+                <p>Сайт с реальными задачами по вёрстке (от простых до сложных). Вы получаете дизайн и должны сверстать его — отличная портфолио-практика.</p>
+            </div>
+            <div class="instrument-card">
+                <div class="instrument-icon">💬</div>
+                <h4>Telegram-сообщества</h4>
+                <p>Чаты "Веб-вёрстка", "HTML/CSS вопросы" – тысячи новичков и профи помогают разобраться с ошибками. Не стесняйтесь спрашивать!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Финальный совет-мотивация -->
+    <div class="highlight" style="background: #e8f1f5; margin-bottom: 50px;">
+        <p style="font-size: 1.1rem;"><strong>✨ Резюме для начинающего верстальщика ✨</strong><br>
+        Чтобы создать свой сайт с нуля, нужно пройти 6 этапов, но самый творческий и важный — ручная вёрстка на HTML/CSS. Начните с малого: простой визитки или карточки рецепта. Используйте VS Code, изучайте теги и свойства, смотрите, как меняется страница. GitHub Pages сделает ваш код доступным для всего мира за 5 минут. Вёрстка — это суперсила, которая открывает двери в IT. Действуйте!</p>
+    </div>
+</div>
+
+<footer class="footer">
+    <div class="container">
+        <p>🔧 Простое руководство по созданию сайта: этапы и инструменты. Особый фокус — HTML, CSS, ручная вёрстка.</p>
+        <p style="margin-top: 14px; font-size: 0.85rem;">Создавайте, экспериментируйте и не бойтесь кода — каждый профессионал когда-то начинал с первой строчки &lt;h1&gt;.</p>
+    </div>
+</footer>
+
+</body>
+</html>

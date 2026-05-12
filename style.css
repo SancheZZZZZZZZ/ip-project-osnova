@@ -1,0 +1,247 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            background: #fbfdfe;
+            color: #152b3c;
+            line-height: 1.55;
+            scroll-behavior: smooth;
+        }
+
+        /* Контейнер с ограничением ширины */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Шапка */
+        .hero {
+            background: linear-gradient(115deg, #0e2a38 0%, #1d4b5e 100%);
+            color: white;
+            padding: 64px 0 70px;
+            text-align: center;
+            border-bottom: 4px solid #f3b33d;
+        }
+
+        .hero h1 {
+            font-size: 2.8rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            margin-bottom: 18px;
+        }
+
+        .hero .tagline {
+            font-size: 1.25rem;
+            max-width: 720px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        .hero-badge {
+            background: rgba(243, 179, 61, 0.2);
+            display: inline-block;
+            padding: 6px 16px;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+            backdrop-filter: blur(2px);
+        }
+
+        /* Секции */
+        .section {
+            padding: 60px 0;
+            border-bottom: 1px solid #e4edf2;
+        }
+
+        .section:last-of-type {
+            border-bottom: none;
+        }
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            color: #164456;
+            letter-spacing: -0.3px;
+        }
+
+        .section-sub {
+            font-size: 1.1rem;
+            color: #2c5a6e;
+            margin-bottom: 40px;
+            max-width: 800px;
+        }
+
+        /* карточки этапов */
+        .stages-grid {
+            display: flex;
+            flex-direction: column;
+            gap: 28px;
+        }
+
+        .stage-card {
+            background: white;
+            border-radius: 28px;
+            padding: 28px 32px;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.03);
+            border: 1px solid #e2edf2;
+            transition: all 0.2s;
+        }
+
+        .stage-card:hover {
+            border-color: #cbdde6;
+            box-shadow: 0 12px 24px -12px rgba(0, 0, 0, 0.08);
+        }
+
+        .stage-number {
+            display: inline-block;
+            background: #eef3f8;
+            color: #1f6e8a;
+            font-weight: 700;
+            padding: 4px 16px;
+            border-radius: 40px;
+            font-size: 0.85rem;
+            margin-bottom: 18px;
+        }
+
+        .stage-card h3 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 14px;
+            color: #0f3a48;
+        }
+
+        .stage-card p {
+            margin-bottom: 18px;
+            color: #2d4f61;
+        }
+
+        .tools-tag {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 12px;
+        }
+
+        .tool-label {
+            background: #f2f6f9;
+            padding: 4px 14px;
+            border-radius: 30px;
+            font-size: 0.8rem;
+            color: #1f5e77;
+        }
+
+        /* Блок ИНСТРУМЕНТЫ (особый упор на ручную вёрстку / HTML/CSS) */
+        .instruments-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 32px;
+            margin: 40px 0 20px;
+        }
+
+        .instrument-card {
+            background: white;
+            border-radius: 24px;
+            padding: 28px;
+            border: 1px solid #e2edf2;
+            transition: transform 0.2s ease;
+        }
+
+        .instrument-card:hover {
+            transform: translateY(-4px);
+            border-color: #c8dae5;
+        }
+
+        .instrument-icon {
+            font-size: 2.6rem;
+            margin-bottom: 16px;
+        }
+
+        .instrument-card h4 {
+            font-size: 1.45rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #175873;
+        }
+
+        .instrument-cat {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.8px;
+            color: #f3b33d;
+            margin-bottom: 12px;
+        }
+
+        .instrument-card p {
+            margin-bottom: 16px;
+            color: #2e5a6e;
+        }
+
+        .code-sample {
+            background: #0e262f;
+            color: #e6f7ff;
+            padding: 14px 18px;
+            border-radius: 16px;
+            font-family: 'SF Mono', 'Fira Code', monospace;
+            font-size: 0.85rem;
+            margin-top: 14px;
+            overflow-x: auto;
+            white-space: pre-wrap;
+        }
+
+        /* таблица сравнения */
+        .comp-table {
+            width: 100%;
+            background: white;
+            border-radius: 24px;
+            overflow: hidden;
+            border: 1px solid #e2edf2;
+            margin: 30px 0;
+        }
+
+        .comp-table th, .comp-table td {
+            padding: 14px 18px;
+            text-align: left;
+            border-bottom: 1px solid #e9f0f4;
+        }
+
+        .comp-table th {
+            background: #eef3f8;
+            font-weight: 700;
+            color: #164456;
+        }
+
+        .comp-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .highlight {
+            background: #fef8e7;
+            border-left: 4px solid #f3b33d;
+            padding: 20px 26px;
+            border-radius: 20px;
+            margin: 32px 0;
+        }
+
+        .footer {
+            background: #0e2a38;
+            color: #cbdbe2;
+            padding: 38px 0;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 700px) {
+            .hero h1 { font-size: 2rem; }
+            .section-title { font-size: 1.6rem; }
+            .stage-card h3 { font-size: 1.3rem; }
+            .container { padding: 0 18px; }
+            .stage-card { padding: 20px; }
+        }
